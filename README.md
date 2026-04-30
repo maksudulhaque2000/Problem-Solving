@@ -1,4 +1,8 @@
-# Problem Solving Workspace
+<h1 align="center">Problem Solving Workspace</h1>
+
+<div align="center">
+  <img src="./preview.jpg" height="400" width="800" alt="Problem Solving Workspace Cover"/>
+</div>
 
 Use this repository to track competitive programming and interview practice.
 
